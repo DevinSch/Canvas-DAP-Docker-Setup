@@ -1,0 +1,4 @@
+logging
+requests
+instructure-dap-client[postgresql]
+pysqlsync[postgresql]
