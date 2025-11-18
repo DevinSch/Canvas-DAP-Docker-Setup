@@ -44,6 +44,11 @@ After the database is set up, there is no need to rebuild the containers. Theu c
 Then either navigate to the database-app container to sync data or pull new tables, or open PgAdmin (http://localhost:5050/) to query information from the database.
 
 
+## Tables by Namespace
+- Canvas: https://developerdocs.instructure.com/services/dap/dataset/dataset-namespaces/dataset-canvas
+- canvas_logs: https://developerdocs.instructure.com/services/dap/dataset/dataset-namespaces/dataset-canvaslogs
+- Catalog: https://developerdocs.instructure.com/services/dap/dataset/dataset-namespaces/dataset-catalog
+
 ## Resources 
 - Getting started guide: https://developerdocs.instructure.com/services/dap/dap-cli-readme/dap-cli-getting-started 
 - DAP ENV variables: https://developerdocs.instructure.com/services/dap/dap-cli-readme/dap-cli-reference/dap-cli-reference-env-vars
